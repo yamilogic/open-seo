@@ -20,6 +20,8 @@ import time
 import sys
 import argparse
 
+import utils.transport
+import utils.session
 def is_server_ready(port, timeout=30):
     """Wait for server to be ready by polling the port."""
     start_time = time.time()
